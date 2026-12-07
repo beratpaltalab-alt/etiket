@@ -8,5 +8,16 @@
     "Prototip denemesi: USB takılma düzeltmesi"
    ]
   }
+ },
+ "RevB": {
+  "deneme": {
+   "surum": "1.3.1",
+   "dosya": "yazilim-RevB-1.3.1.bin.gz",
+   "crc32": "e9f47c31",
+   "notlar": [
+    "Kapak etiketi modu (1 ve 30 numaralı tuşa 3 sn bas)",
+    "Kart türü kontrolü"
+   ]
+  }
  }
 }
